@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notebook-resource-profiler"
+version = "0.1.0"
+description = "Measure Python functions and code blocks in notebooks and scripts."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+diagnose = ["threadpoolctl>=3", "psutil>=5.9"]
+process = ["psutil>=5.9"]
+scalar = ["counted-float>=0.9.4,<3"]
+test = ["pytest>=7", "psutil>=5.9"]
+notebook = ["ipykernel>=6", "nbformat>=5.7", "psutil>=5.9"]
+
+[project.scripts]
+nrp = "notebook_resource_profiler.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["notebook_resource_profiler"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
