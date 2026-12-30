@@ -145,7 +145,7 @@ Tests run the installed package, execute both notebooks in separate in-process J
 ### Note 1
 ### How to clone
 
-Go up to the green code button from the main repo page. Then use one of three (plus) ways to get the code.
+Go up to the green code button from the main repo page to copy-paste the commands below, or use them from here. Use one of four (plus?) ways to get the code.
 
 - 1 . Easiest is to use HTTP and use the HTTPS authentication (credential entry.)
    - 1.1. From terminal/prompt, in the location you want the profiler, `git clone https://github.com/bballdave025/notebook-resource-profiler.git`
