@@ -4,7 +4,7 @@ Measure wall time, CPU time, memory, disk I/O, GPU memory, and optional FLOPs in
 
 ## Try it
 
-Use Python 3.10 or newer. From a local clone, install into the interpreter you use for the notebook.
+Use Python 3.10 or newer. From a local clone<sup>[1]</sup>, install into the interpreter you use for the notebook.
 
 ```console
 python -m pip install .
@@ -137,3 +137,23 @@ python -I -m pytest -q -rs
 ```
 
 Tests run the installed package, execute both notebooks in separate in-process Jupyter kernels and use synthetic inputs. Framework checks skip when their optional dependencies are absent. CUDA boundary tests use a simulated two-device backend. The optional ResNet-50 test constructs random weights locally and compares predictions and activation gradients with and without profiling.
+
+---
+
+## Notes
+
+### Note 1: How to clone.
+
+Go up to the green code button. Then use one of three (plus) ways to get the code.
+
+1. Easiest is to use HTTP and use the HTTPS authentication (credential entry.)
+   1.1. From terminal/prompt, in the location you want the profiler, `git clone https://github.com/bballdave025/notebook-resource-profiler.git`
+   1.2. Enter GitHub username and password, then two factor authentication information if 2FA is set up.
+2. Most common among developers (I actually don't have the statistics, but I'm pretty sure about the statement) is to use SSH authentication
+   2.1. Make sure you have your local SSH keys generated, the relevant file content uploaded to GitHub, and any other SSH setup complete. (Search online or with an LLM AI Assistant for "Set up SSH for GitHub".)
+   2.2. From terminal/prompt, in the location you want the profiler, `git clone git@github.com:bballdave025/notebook-resource-profiler.git`.
+3. If you know what you're doing and/or want to use one of these other options, use and/or search or ask for how to use
+   3.1. GitHub CLI
+   3.2. Download ZIP
+   3.3. (I don't know if "Open in GitHub Copilot app" or "Open in GitHub Desktop" allow you to use the code.)
+
