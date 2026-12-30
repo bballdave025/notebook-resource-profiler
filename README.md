@@ -147,7 +147,7 @@ Tests run the installed package, execute both notebooks in separate in-process J
 
 Go up to the green code button from the main repo page. Then use one of three (plus) ways to get the code.
 
-- 1. Easiest is to use HTTP and use the HTTPS authentication (credential entry.)
+- 1. 1. Easiest is to use HTTP and use the HTTPS authentication (credential entry.)
    - 1.1. From terminal/prompt, in the location you want the profiler, `git clone https://github.com/bballdave025/notebook-resource-profiler.git`
    - 1.2. Enter GitHub username and password, then two factor authentication information if 2FA is set up.
 - 2. Most common among developers (I actually don't have the statistics, but I'm pretty sure about the statement) is to use SSH authentication
