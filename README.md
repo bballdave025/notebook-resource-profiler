@@ -4,7 +4,7 @@ Measure wall time, CPU time, memory, disk I/O, GPU memory, and optional FLOPs in
 
 ## Try it
 
-Use Python 3.10 or newer. From a local clone<sup>[1]</sup>, install into the interpreter you use for the notebook.
+Use Python 3.10 or newer. From a local clone<sup>[1](#note-1)</sup>, install into the interpreter you use for the notebook.
 
 ```console
 python -m pip install .
@@ -142,7 +142,8 @@ Tests run the installed package, execute both notebooks in separate in-process J
 
 ## Notes
 
-### Note 1: How to clone.
+### Note 1
+### How to clone
 
 Go up to the green code button from the main repo page. Then use one of three (plus) ways to get the code.
 
